@@ -1,0 +1,13 @@
+import random
+a = random.randint(0,6)
+b = random.randint(0,6)
+if(a%2==0 and b%2==0):
+    print('fener kazandi')
+elif(a%2!=0 and b%2==0):
+    print('berabere')
+elif(a%2==0 and b%2!=0):
+    print('berabere')
+else:
+    print('gs kazandi')
+    
+    HUSEYİN TALHA DUNDAR
